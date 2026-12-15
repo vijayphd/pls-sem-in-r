@@ -8,6 +8,7 @@
 [![seminr](https://img.shields.io/badge/seminr-2.x-2b4c7e.svg)](https://cran.r-project.org/package=seminr)
 [![Quarto](https://img.shields.io/badge/Quarto-report-75AADB.svg)](https://quarto.org/)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Launch in Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/vijayphd/pls-sem-in-r/HEAD?urlpath=rstudio)
 
 **[Read the full worked analysis →](analysis.md)**
 

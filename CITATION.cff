@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "PLS-SEM in R for Management Research"
+abstract: "A reviewer-ready PLS-SEM workflow in R with seminr: reliability, bootstrapped HTMT, VIF, 5,000-resample paths, f2, PLSpredict, mediation, moderation, IPMA and an APA write-up."
+authors:
+  - name: "Vijayakumar P"
+    website: "https://vijayphd.com"
+license: MIT
+repository-code: "https://github.com/vijayphd/pls-sem-in-r"
+url: "https://github.com/vijayphd/pls-sem-in-r"
